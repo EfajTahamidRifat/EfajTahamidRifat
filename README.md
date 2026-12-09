@@ -1,4 +1,4 @@
-<div align="center">
+<img width="960" height="270" alt="efaj-github-banner" src="https://github.com/user-attachments/assets/167e3619-a794-49ea-b6e1-b4b068364d77" /><div align="center">
 
 # Efaj Tahamid Rifat
 
