@@ -9,11 +9,12 @@ Based in Rangpur, Bangladesh. Founder of [The Code Bros](https://thecodebros.xyz
 
 ## Now: AIDOT, RISC‑V AI hardware
 
-AIDOT plugs into a RISC‑V core through the standard CORE‑V eXtension Interface. Results so far, all from
-cycle‑accurate RTL simulation (not on silicon yet):
+AIDOT plugs into a RISC‑V core through the standard CORE‑V eXtension Interface. Results so far, from
+cycle‑accurate RTL simulation and a first FPGA test (not on a manufactured chip yet):
 
 - **11×** faster INT4 matrix‑vector on the unmodified 32‑bit OpenHW CV32E40X than the fastest plain code
 - **6.6×** faster TensorFlow Lite Micro int8 layer on the 64‑bit CVA6, outputs bit‑identical to the reference
+- **6 billion** random results checked on a real Xilinx Artix-7 FPGA at 100 MHz, 0 errors
 - **123 / 123** CPU tests pass; formal proofs of the arithmetic
 - **0.011 mm²**, about **350 MHz** worst case and **1 mW** at 100 MHz on a real 55 nm process (before layout)
 
