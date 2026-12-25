@@ -2,8 +2,8 @@
 
 # Dewan Efaj Tahamid Rifat
 
-I design **AIDOT**, a small AI unit for RISC‑V processors: one instruction does sixteen 4‑bit × 8‑bit multiply‑adds,
-so on‑device AI runs in far fewer cycles. I also build software: Android apps, developer tools and AI agents.
+Software developer and AI engineer. I build software for clients, and I design **AIDOT**, a small AI unit for
+RISC‑V processors: one instruction does sixteen 4‑bit × 8‑bit multiply‑adds, so on‑device AI runs in far fewer cycles.
 
 Based in Rangpur, Bangladesh. Founder of [The Code Bros](https://thecodebros.xyz).
 
@@ -24,7 +24,18 @@ cycle‑accurate RTL simulation (not on silicon yet):
 
 The AIDOT design itself is licensed IP. For the datasheet: efajtahamid@gmail.com
 
-## Other projects
+## Software development
+
+Through [The Code Bros](https://thecodebros.xyz) I build software for businesses, remote and in writing:
+
+- **Web apps and SaaS:** multi‑tenant dashboards, APIs and admin tools (Next.js, React, Node.js, FastAPI, PostgreSQL)
+- **AI integrations:** LLM features, agents and document pipelines built into existing products
+- **Automation:** Telegram bots, lead and workflow automation, integrations between business tools
+- **Android apps:** offline‑first apps in Kotlin and Jetpack Compose, published on Google Play
+
+Most client work is under NDA, so it is not public here. Ask me for a walkthrough.
+
+## Open-source projects
 
 | Repository | What it is |
 | :--- | :--- |
@@ -38,8 +49,10 @@ I use AI tools to build faster, and I check everything they produce: unit tests,
 proofs for hardware, and scripts that reproduce every result with one command. Numbers I publish say how they
 were measured.
 
-**Languages and tools:** SystemVerilog, Verilog, C, Python, TypeScript, Kotlin · Verilator, Yosys, OpenSTA,
-SymbiYosys, gem5 · RISC‑V (CVA6, CV32E40X)
+**Software:** TypeScript, Python, Kotlin, C · Next.js, React, Node.js, FastAPI, Flask, PostgreSQL, Supabase ·
+Jetpack Compose · Docker, Linux, GitHub Actions
+
+**Hardware:** SystemVerilog, Verilog · Verilator, Yosys, OpenSTA, SymbiYosys, gem5 · RISC‑V (CVA6, CV32E40X)
 
 ## Contact
 
