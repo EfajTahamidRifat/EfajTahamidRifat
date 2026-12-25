@@ -1,61 +1,47 @@
-<img width="960" height="270" alt="efaj-github-banner" src="https://github.com/user-attachments/assets/167e3619-a794-49ea-b6e1-b4b068364d77" /><div align="center">
+<img width="960" height="270" alt="efaj-github-banner" src="https://github.com/user-attachments/assets/167e3619-a794-49ea-b6e1-b4b068364d77" />
 
-# Efaj Tahamid Rifat
+# Dewan Efaj Tahamid Rifat
 
-**Software Developer · AI Systems Architect · SaaS & Web3 Builder**  
-Founder at [**The Coder Bros**](https://thecodebros.xyz) · Building autonomous agents, full-stack platforms & offline-first mobile tools.
+I design **AIDOT**, a small AI unit for RISC‑V processors: one instruction does sixteen 4‑bit × 8‑bit multiply‑adds,
+so on‑device AI runs in far fewer cycles. I also build software: Android apps, developer tools and AI agents.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-efajtahamid.monster-0B0D12?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://efajtahamid.monster)
-[![Agency](https://img.shields.io/badge/Agency-thecodebros.xyz-0B0D12?style=for-the-badge&logo=gnometerminal&logoColor=EF4444)](https://thecodebros.xyz)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--6025--6070-0B0D12?style=for-the-badge&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0001-6025-6070)
+Based in Rangpur, Bangladesh. Founder of [The Code Bros](https://thecodebros.xyz).
 
-</div>
+## Now: AIDOT, RISC‑V AI hardware
 
----
+AIDOT plugs into a RISC‑V core through the standard CORE‑V eXtension Interface. Results so far, all from
+cycle‑accurate RTL simulation (not on silicon yet):
 
-### What I Build
+- **11×** faster INT4 matrix‑vector on the unmodified 32‑bit OpenHW CV32E40X than the fastest plain code
+- **6.6×** faster TensorFlow Lite Micro int8 layer on the 64‑bit CVA6, outputs bit‑identical to the reference
+- **123 / 123** CPU tests pass; formal proofs of the arithmetic
+- **0.011 mm²**, about **350 MHz** worst case and **1 mW** at 100 MHz on a real 55 nm process (before layout)
 
-- **AI Agents & Multi-Model Pipelines** — Orchestrating LLM workflows, vision pipelines, and MCP tooling with production routing and fallback resilience.
-- **Trust & Web3 Infrastructure** — Building verifiable reputation and identity layers for autonomous agents around the **ERC-8004** standard.
-- **Full-Stack SaaS & Automation** — Shipping production web applications, Telegram automation systems, and high-throughput API backends.
-- **Native Android & Developer Tooling** — Crafting offline-first Android utilities, mobile IDEs, and zero-dependency CLI tools.
+| Repository | What it is |
+| :--- | :--- |
+| [**xgrow**](https://github.com/EfajTahamidRifat/xgrow) | The AIDOT series: results, roadmap and how each number was measured ([website](https://efajtahamidrifat.github.io/xgrow/)) |
+| [**aidot-model-checker**](https://github.com/EfajTahamidRifat/aidot-model-checker) | Open source: reads a TensorFlow Lite model in the browser and shows which layers AIDOT speeds up ([try it](https://efajtahamidrifat.github.io/aidot-model-checker/)) |
 
----
+The AIDOT design itself is licensed IP. For the datasheet: efajtahamid@gmail.com
 
-### Tech Stack
+## Other projects
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0B0D12?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-0B0D12?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-0B0D12?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask" />
-  <img src="https://img.shields.io/badge/TypeScript-0B0D12?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-0B0D12?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-0B0D12?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Kotlin-0B0D12?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-0B0D12?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0B0D12?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-0B0D12?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Ethereum_/_Base-0B0D12?style=flat-square&logo=ethereum&logoColor=627EEA" alt="Ethereum" />
-  <img src="https://img.shields.io/badge/Linux-0B0D12?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
-</p>
+| Repository | What it is |
+| :--- | :--- |
+| [**WebLab**](https://github.com/EfajTahamidRifat/WebLab) | Native Android web IDE: editor with syntax highlighting, local Node.js runtime, terminal and live preview (Kotlin, Jetpack Compose) |
+| [**erc8004-agent-auth**](https://github.com/EfajTahamidRifat/erc8004-agent-auth) | Authentication and signed attestations for AI agents on Ethereum and Base, built on ERC‑8004 (Python) |
+| [**Linkrot**](https://github.com/EfajTahamidRifat/Linkrot) | Zero‑dependency Node CLI that finds dead links and broken social previews in docs and READMEs |
 
----
+## How I work
 
-### Selected Projects
+I use AI tools to build faster, and I check everything they produce: unit tests, random stress tests, formal
+proofs for hardware, and scripts that reproduce every result with one command. Numbers I publish say how they
+were measured.
 
-| Project | Description | Core Stack |
-| :--- | :--- | :--- |
-| [**erc8004-agent-auth**](https://github.com/EfajTahamidRifat/erc8004-agent-auth) | Authentication, signed attestations, and trust verification for autonomous AI agents on Ethereum & Base | `Python` · `ERC-8004` |
-| [**Parallax**](https://github.com/EfajTahamidRifat/Parallax) | AI skill that builds cinematic, scroll-driven websites with automated visual asset sourcing | `HTML` · `CSS` · `AI` |
-| [**Linkrot**](https://github.com/EfajTahamidRifat/Linkrot) | Zero-dependency Node CLI for catching dead links and broken social previews in docs and READMEs | `JavaScript` · `Node.js` |
-| [**WebLab**](https://github.com/EfajTahamidRifat/WebLab) | Open-source native Android web IDE with syntax highlighting, local Node.js runtime, terminal & live preview | `Kotlin` · `Jetpack Compose` |
-| [**fire-inspection-project**](https://github.com/EfajTahamidRifat/fire-inspection-project) | Automated inspection workflow, compliance tracking, and reporting system | `Python` |
+**Languages and tools:** SystemVerilog, Verilog, C, Python, TypeScript, Kotlin · Verilator, Yosys, OpenSTA,
+SymbiYosys, gem5 · RISC‑V (CVA6, CV32E40X)
 
----
+## Contact
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=EfajTahamidRifat&show_icons=true&bg_color=0B0D12&title_color=38BDF8&icon_color=EF4444&text_color=E5E7EB&border_color=1F2937&hide_border=false" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EfajTahamidRifat&layout=compact&bg_color=0B0D12&title_color=38BDF8&text_color=E5E7EB&border_color=1F2937&hide_border=false" height="165" alt="Top Languages" />
-
-</div>
+[efajtahamid@gmail.com](mailto:efajtahamid@gmail.com) · [efajtahamid.monster](https://efajtahamid.monster) ·
+[X @et_rifat](https://x.com/et_rifat) · [ORCID 0009‑0001‑6025‑6070](https://orcid.org/0009-0001-6025-6070)
